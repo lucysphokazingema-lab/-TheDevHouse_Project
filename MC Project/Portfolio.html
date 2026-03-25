@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>TheDevHouse - Our Apps</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+                  url("images/background.jpg.jpeg"); /* fixed path */
+      background-size: cover;
+      background-position: center;
+      color: white;
+    }
+    nav { background-color: rgba(0,0,0,0.6); padding: 15px; text-align: center; }
+    nav a { color: white; margin: 15px; text-decoration: none; font-weight: bold; }
+    nav a:hover { color: yellow; }
+    header { text-align: center; padding: 40px; }
+    header h1 { font-size: 45px; text-shadow: 2px 2px 5px black; }
+    header p { font-size: 18px; max-width: 700px; margin: auto; line-height: 1.6; }
+    .portfolio { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; padding: 40px; }
+    .project { background-color: rgba(255,255,255,0.1); border-radius: 10px; padding: 20px; text-align: center; transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .project:hover { transform: scale(1.05); box-shadow: 0 0 20px yellow; }
+    .project img { width: 100%; height: 180px; object-fit: cover; border-radius: 8px; margin-bottom: 15px; }
+    .project h2 { margin: 10px 0; font-size: 22px; color: #f1c40f; }
+    .project p { font-size: 16px; line-height: 1.4; }
+    .tech { margin-top: 10px; font-size: 14px; color: #ddd; }
+    .stars { color: gold; font-size: 20px; margin: 10px 0; }
+    .comments { background-color: rgba(0,0,0,0.4); border-radius: 8px; padding: 10px; margin-top: 10px; text-align: left; font-size: 14px; }
+    .comments p { margin: 5px 0; }
+    .btn { display: inline-block; margin-top: 15px; padding: 10px 20px; background-color: #f1c40f; color: black; font-weight: bold; border-radius: 5px; text-decoration: none; transition: background-color 0.3s ease; }
+    .btn:hover { background-color: orange; color: white; }
+    footer { background-color: rgba(0,0,0,0.6); padding: 10px; text-align: center; color: white; }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="home.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="portfolio.html">Apps</a>
+    <a href="contact.html">Contact</a>
+    <a href="team.html">Team</a>
+  </nav>
+
+  <header>
+    <h1>Apps We Built</h1>
+    <p><b>TheDevHouse</b> creates apps that inspire, connect, and solve real-world problems. Here are some of our proudest creations, blending creativity with technology.</p>
+  </header>
+
+  <section class="portfolio">
+    <!-- MoneySave System -->
+    <div class="project">
+      <img src="images/MoneySave.jpg" alt="MoneySave System"> <!-- fixed path -->
+      <h2>MoneySave System</h2>
+      <p>This system helps managers to update and check stock. If something is running short, they can see it quickly and take action. It also shows ratings so managers can track performance.</p>
+      <div class="tech">Technologies: HTML, CSS, JavaScript, SQL</div>
+      <div class="stars">★★★★★</div>
+      <div class="comments">
+        <p><b>Manager:</b> “Now I can see stock shortages instantly.”</p>
+        <p><b>Employee:</b> “It makes updating records easy.”</p>
+      </div>
+      <a href="moneysave.html" class="btn">View Details</a>
+    </div>
+
+    <!-- Logistics Application -->
+    <div class="project">
+      <img src="images/tracking.jpeg" alt="Logistics Application"> <!-- fixed path -->
+      <h2>Logistics Application</h2>
+      <p>A modern logistics solution that allows customers to order products (like laptops from China), track parcels in real-time, and monitor trucks during delivery. It ensures transparency, reliability, and efficiency in global shipping.</p>
+      <div class="tech">Technologies: Java, Spring Boot, SQL, GPS Tracking</div>
+      <div class="stars">★★★★☆</div>
+      <div class="comments">
+        <p><b>User:</b> “I can track my laptop shipment step by step.”</p>
+        <p><b>Manager:</b> “Truck monitoring makes logistics more secure.”</p>
+      </div>
+      <a href="logistics.html" class="btn">View More Details</a>
+      <p style="margin-top:10px;"><b>Source:</b> <a href="https://share.google/MT5Bg9uz7iVTJ7NJN" target="_blank" style="color:yellow;">GitHub Repository</a></p>
+    </div>
+
+    <!-- ChatConnect -->
+    <div class="project">
+      <img src="images/app3.png" alt="ChatConnect"> <!-- fixed path -->
+      <h2>ChatConnect</h2>
+      <p>A secure messaging platform built for modern communication. With group chats, emojis, file sharing, and lightning-fast performance, it keeps people connected — whether for fun or productivity.</p>
+      <div class="tech">Technologies: JavaScript, Node.js, MongoDB</div>
+      <div class="stars">★★★★★</div>
+      <div class="comments">
+        <p><b>User:</b> “Smooth and reliable, I use it daily.”</p>
+        <p><b>User:</b> “Better than other chat apps.”</p>
+      </div>
+      <a href="chatconnect.html" class="btn">View Details</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 TheDevHouse</p>
+  </footer>
+
+</body>
+</html>

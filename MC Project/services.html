@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>TheDevHouse - Services</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+                  url("images/background.jpg.jpeg"); /* fixed path */
+      background-size: cover;
+      background-position: center;
+      color: white;
+    }
+
+    nav {
+      background-color: rgba(0,0,0,0.6);
+      padding: 15px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      margin: 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: yellow;
+    }
+
+    header {
+      text-align: center;
+      padding: 40px;
+    }
+
+    header h1 {
+      font-size: 45px;
+      text-shadow: 2px 2px 5px black;
+    }
+
+    header p {
+      font-size: 18px;
+      max-width: 700px;
+      margin: auto;
+      line-height: 1.6;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      padding: 40px;
+    }
+
+    .service {
+      background-color: rgba(255,255,255,0.1);
+      border-radius: 10px;
+      padding: 20px;
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .service:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 20px yellow;
+    }
+
+    .service img {
+      width: 80px;
+      height: 80px;
+      margin-bottom: 15px;
+    }
+
+    .service h2 {
+      font-size: 22px;
+      color: #f1c40f;
+      margin-bottom: 10px;
+    }
+
+    .service p {
+      font-size: 15px;
+      line-height: 1.5;
+    }
+
+    .workflow {
+      max-width: 900px;
+      margin: 40px auto;
+      background-color: rgba(255,255,255,0.1);
+      padding: 30px;
+      border-radius: 10px;
+      text-align: center;
+    }
+
+    .workflow h2 {
+      color: #f1c40f;
+      margin-bottom: 20px;
+    }
+
+    .workflow ul {
+      list-style: none;
+      padding: 0;
+      font-size: 16px;
+      line-height: 1.8;
+    }
+
+    .workflow ul li {
+      margin: 10px 0;
+      background-color: rgba(0,0,0,0.4);
+      padding: 10px;
+      border-radius: 8px;
+    }
+
+    footer {
+      background-color: rgba(0,0,0,0.6);
+      padding: 10px;
+      text-align: center;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="home.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="portfolio.html">Apps</a>
+    <a href="contact.html">Contact</a>
+    <a href="team.html">Team</a>
+  </nav>
+
+  <header>
+    <h1>Our Services</h1>
+    <p>At TheDevHouse, we don’t just build apps — we work with you step by step to design solutions that fit your needs. From the first idea to the final product, here’s how we help businesses and individuals succeed:</p>
+  </header>
+
+  <section class="services">
+    <div class="service">
+      <img src="images/app development.jpg" alt="App Development"> <!-- fixed path -->
+      <h2>App Development</h2>
+      <p>We turn your ideas into working mobile and desktop apps. We start by listening to your goals, then design, build, and test until you have a product ready to launch.</p>
+    </div>
+
+    <div class="service">
+      <img src="images/web solutions.jpg" alt="Web Solutions"> <!-- fixed path -->
+      <h2>Web Solutions</h2>
+      <p>We create modern websites and web apps that help you grow online. Our process includes planning, design, coding, and ongoing support to keep your site fast and secure.</p>
+    </div>
+
+    <div class="service">
+      <img src="images/game design.jpg" alt="Game Design"> <!-- fixed path -->
+      <h2>Game Design</h2>
+      <p>We design fun and engaging games. We focus on creativity, graphics, and smooth gameplay so your audience enjoys every moment.</p>
+    </div>
+
+    <div class="service">
+      <img src="images/UX design.jpg" alt="UX Design"> <!-- fixed path -->
+      <h2>UI/UX Design</h2>
+      <p>We make sure your apps and websites are easy to use. Our design team creates clear layouts and smooth experiences so users feel comfortable and confident.</p>
+    </div>
+
+    <div class="service">
+      <img src="images/custom software.jpg" alt="Custom Software"> <!-- fixed path -->
+      <h2>Custom Software</h2>
+      <p>We build software systems that solve specific problems. Whether it’s managing data, tracking deliveries, or automating tasks, we design solutions that work for you.</p>
+    </div>
+
+    <div class="service">
+      <img src="images/consulting & strategy.jpg" alt="Consulting"> <!-- fixed path -->
+      <h2>Consulting & Strategy</h2>
+      <p>We guide you through the digital world. From planning your project to choosing the right technology, we help you make smart decisions and succeed long-term.</p>
+    </div>
+  </section>
+
+  <div class="workflow">
+    <h2>How We Work</h2>
+    <ul>
+      <li><b>1. Idea:</b> We start by understanding your vision and goals.</li>
+      <li><b>2. Design:</b> Our team creates clear plans and user-friendly designs.</li>
+      <li><b>3. Build:</b> We develop your app or system with quality and speed.</li>
+      <li><b>4. Launch:</b> We test carefully and deliver a product ready for use.</li>
+      <li><b>5. Support:</b> We stay with you, offering updates and improvements.</li>
+    </ul>
+  </div>
+
+  <footer>
+    <p>© 2026 TheDevHouse</p>
+  </footer>
+
+</body>
+</html>

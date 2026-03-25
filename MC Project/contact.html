@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact Us - TheDevHouse</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+                  url("images/background.jpg.jpeg"); /* fixed path */
+      background-size: cover;
+      background-position: center;
+      color: white;
+    }
+
+    nav {
+      background-color: rgba(0,0,0,0.6);
+      padding: 15px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      margin: 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: yellow;
+    }
+
+    header {
+      text-align: center;
+      padding: 40px;
+    }
+
+    header h1 {
+      font-size: 45px;
+      text-shadow: 2px 2px 5px black;
+    }
+
+    header p {
+      font-size: 18px;
+      max-width: 700px;
+      margin: auto;
+      line-height: 1.6;
+    }
+
+    .contact-container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 40px;
+      background-color: rgba(255,255,255,0.1);
+      border-radius: 10px;
+      display: flex;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+
+    .contact-info, .contact-form {
+      flex: 1;
+      min-width: 300px;
+    }
+
+    .contact-info h2, .contact-form h2 {
+      color: #f1c40f;
+    }
+
+    .contact-info p, .contact-form p {
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    .contact-form input, .contact-form textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 5px;
+      border: none;
+    }
+
+    .contact-form button {
+      padding: 10px 20px;
+      background-color: #f1c40f;
+      color: black;
+      font-weight: bold;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .contact-form button:hover {
+      background-color: orange;
+      color: white;
+    }
+
+    /* Chatbot styles */
+    .chatbot {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      width: 300px;
+      background-color: rgba(0,0,0,0.8);
+      border-radius: 10px;
+      padding: 15px;
+      color: white;
+      font-size: 14px;
+    }
+
+    .chatbot h3 {
+      margin: 0 0 10px;
+      color: #f1c40f;
+      text-align: center;
+    }
+
+    .chat-window {
+      height: 200px;
+      overflow-y: auto;
+      background-color: rgba(255,255,255,0.1);
+      padding: 10px;
+      border-radius: 5px;
+      margin-bottom: 10px;
+    }
+
+    .chat-window p {
+      margin: 5px 0;
+    }
+
+    .chat-input {
+      display: flex;
+      gap: 5px;
+    }
+
+    .chat-input input {
+      flex: 1;
+      padding: 5px;
+      border-radius: 5px;
+      border: none;
+    }
+
+    .chat-input button {
+      padding: 5px 10px;
+      background-color: #f1c40f;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 12px;
+    }
+
+    .chat-input button:hover {
+      background-color: orange;
+      color: white;
+    }
+
+    footer {
+      background-color: rgba(0,0,0,0.6);
+      padding: 10px;
+      text-align: center;
+      color: white;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="portfolio.html">Apps</a>
+    <a href="contact.html">Contact</a>
+    <a href="team.html">Team</a>
+  </nav>
+
+  <header>
+    <h1>Contact Us</h1>
+    <p>We’d love to hear from you! Whether you have a question, feedback, or a project idea, reach out to TheDevHouse team.</p>
+  </header>
+
+  <div class="contact-container">
+    <!-- Contact Information -->
+    <div class="contact-info">
+      <h2>Our Contact Details</h2>
+      <p><b>Email:</b> info@thedevhouse.com</p>
+      <p><b>Phone:</b> 0697115276</p> <!-- updated number -->
+      <p><b>Address:</b> Durban, KwaZulu-Natal, South Africa</p>
+      <p><b>Working Hours:</b> Mon – Fri, 9:00 AM – 5:00 PM</p>
+    </div>
+
+    <!-- Contact Form -->
+    <div class="contact-form">
+      <h2>Send Us a Message</h2>
+      <form>
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Chatbot -->
+  <div class="chatbot">
+    <h3>🤖 Ask DevBot</h3>
+    <div class="chat-window" id="chat-window">
+      <p><b>DevBot:</b> Hi there! Type "hi" to start. I’ll give you options to learn more about TheDevHouse.</p>
+    </div>
+    <div class="chat-input">
+      <input type="text" id="user-input" placeholder="Type here...">
+      <button onclick="sendMessage()">Send</button>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2026 TheDevHouse</p>
+  </footer>
+
+  <script>
+    function sendMessage() {
+      const input = document.getElementById("user-input");
+      const chatWindow = document.getElementById("chat-window");
+      const userMessage = input.value.trim();
+
+      if (userMessage !== "") {
+        chatWindow.innerHTML += "<p><b>You:</b> " + userMessage + "</p>";
+        respond(userMessage.toLowerCase());
+        chatWindow.scrollTop = chatWindow.scrollHeight;
+        input.value = "";
+      }
+    }
+
+    function respond(message) {
+      const chatWindow = document.getElementById("chat-window");
+      let botResponse = "";
+
+      if (message === "hi") {
+        botResponse = "Welcome to TheDevHouse! Please choose an option:<br>1. About Us<br>2. Our Services<br>3. Our Apps<br>4. Contact Details<br>5. Working Hours<br>6. Location";
+      } else if (message === "1") {
+        botResponse = "TheDevHouse is a creative software company that builds apps, systems, and websites to make life easier.";
+      } else if (message === "2") {
+        botResponse = "We offer app development, web solutions, game design, UI/UX design, custom software, and consulting. Visit our Services page for details.";
+      } else if (message === "3") {
+        botResponse = "Check out the apps we built, like MoneySave and Logistics, on our Apps page.";
+      } else if (message === "4") {
+        botResponse = "You can reach us at info@thedevhouse.com or call 0697115276.";
+      } else if (message === "5") {
+        botResponse = "We are open Monday to Friday, 9:00 AM – 5:00 PM.";
+      } else if (message === "6") {
+        botResponse = "We are based in Durban, KwaZulu-Natal, South Africa.";
+      } else {
+        botResponse = "Sorry, I don’t understand. Type 'hi' to see the menu options.";
+      }
+
+      chatWindow.innerHTML += "<p><b>DevBot:</b> " + botResponse + "</p>";
+    }
+  </script>
+
+</body>
+</html>
